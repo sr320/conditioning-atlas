@@ -1,12 +1,12 @@
 {
-  "run_id": "2026-W47",
-  "date": "2026-11-19",
-  "since": "2026-11-05",
-  "until": "2026-11-19",
-  "screened": 38,
+  "run_id": "2026-W50",
+  "date": "2026-12-08",
+  "since": "2026-11-24",
+  "until": "2026-12-08",
+  "screened": 37,
   "decisions": {
+    "include": 2,
     "exclude": 34,
-    "include": 3,
     "needs_full_text": 1
   },
   "model": "claude-opus-5-5"
