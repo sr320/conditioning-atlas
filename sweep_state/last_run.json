@@ -1,13 +1,14 @@
 {
-  "run_id": "2026-W47",
-  "date": "2026-11-19",
-  "since": "2026-11-05",
-  "until": "2026-11-19",
-  "screened": 38,
+  "run_id": "2026-W51",
+  "date": "2026-12-15",
+  "since": "2026-12-01",
+  "until": "2026-12-15",
+  "screened": 39,
   "decisions": {
-    "exclude": 34,
-    "include": 3,
-    "needs_full_text": 1
+    "exclude": 35,
+    "needs_full_text": 1,
+    "include": 2,
+    "preprint_hold": 1
   },
   "model": "claude-opus-5-5"
 }
