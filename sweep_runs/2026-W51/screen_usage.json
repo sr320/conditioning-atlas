@@ -1,0 +1,14 @@
+{
+  "mode": "batch",
+  "batch_id": "msgbatch_01B5Z9wjaAKrpbC8MBSK4xdX",
+  "model": "claude-opus-5-5",
+  "effort": "low",
+  "n": 39,
+  "screened_now": 39,
+  "usage": {
+    "input_tokens": 30255,
+    "output_tokens": 7002,
+    "cache_read_input_tokens": 1370546,
+    "cache_creation_input_tokens": 36067
+  }
+}

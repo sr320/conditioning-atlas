@@ -1,0 +1,16 @@
+{
+  "run_id": "2026-W52",
+  "since": "2026-12-07",
+  "until": "2026-12-21",
+  "known_ref": null,
+  "per_source": {
+    "europepmc": 29,
+    "pubmed": 25,
+    "openalex": 32
+  },
+  "merged": 54,
+  "dropped_prefilter": 8,
+  "dropped_known": 3,
+  "candidates": 43,
+  "candidates_without_abstract": 0
+}
