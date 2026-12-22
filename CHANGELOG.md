@@ -3,6 +3,15 @@
 Format: newest first. One entry per maintenance pass. See README.md § "Updating the
 atlas" for what a normal entry should record.
 
+## 2026-12-22 — Extract the four screened includes from the W48–W52 sweeps
+
+- Four new rows, removed from `pending_review.tsv`; the atlas now has 143 rows.
+  - `Tomanek_2026` (`rows_bivalve_temp_ph.tsv`, **full text** via PMC13842121): *Mytilus californianus* acclimated 3 weeks to 20 vs 30 C low-tide air crossed with two food rations, then a 5 h, 33 C aerial heat shock. The gill proteome responded less in thermally conditioned and well-fed mussels (380 significant proteins in low temperature-low food vs 152 in high temperature-high food). Direction is `Not assessable` (no organismal endpoint). The schema has no proteomics value for `molecular_layers`, so it is `None` and the proteome is described in `readouts`. The Methods give 5 h for the heat shock where the abstract says 6 h.
+  - `He_2026` (`rows_bivalve_temp_ph.tsv`, abstract only): *Mytilus coruscus* heat hardening; the gain in cardiac thermal tolerance lasts about 5 days and SOD stays elevated to day 9 (`Decayed`). The hardening dose is not in the abstract.
+  - `Gantt_2026` (`rows_coral.tsv`, abstract only): 90 d diel thermal variability (26 C +/- 2.4 C) did not protect two *Orbicella* species against 15 d at 32 C (`No effect`), a null result next to Bay_2015 and DeMerlis_2025. A bioRxiv version exists but its server returned an error.
+  - `RufinoNavarro_2027` (`rows_other.tsv`, abstract only): *Arbacia lixula* offspring of CO2-vent vs ambient parents reared at pH 7.4 and 8.2; vent-origin larvae grew larger and lost culture density more slowly at low pH, while vent females released about half as many eggs. Coded like Kozal_2024; the provenance scope question in the entry below still stands.
+- The three abstract-only rows leave dose, replication or the priming-to-challenge gap `not reported`; full texts would fill them. No Crossref correction or retraction notices for any of the four.
+
 ## 2026-12-22 — Weekly sweeps 2026-W48 to W52, combined (automated screening)
 
 - Combines the five unmerged weekly sweep PRs (#6–#10), which searched Europe PMC, PubMed and OpenAlex for 2026-11-10 to 2026-12-21 with `sweep/queries.yaml` and screened from title and abstract with `claude-opus-5-5` (effort `low`). Because each week searches 14 days and none of the PRs had been merged, 72 of the 164 screenings repeated a paper an earlier week had already screened; repeats never disagreed. Records here keep the first week's line for each paper, with its original date and reason.
