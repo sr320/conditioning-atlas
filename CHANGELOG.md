@@ -3,6 +3,21 @@
 Format: newest first. One entry per maintenance pass. See README.md § "Updating the
 atlas" for what a normal entry should record.
 
+## 2026-12-22 — Add *Loxechinus albus* to the Priming likelihood panel
+
+- New `genome_features.tsv` row for the Chilean red sea urchin (Echinoderm).
+  No nuclear genome assembly exists on NCBI or ENA (BioProject PRJNA241220 is
+  an empty RefSeq placeholder; public data are transcriptomes, mitogenomes and
+  16S amplicons), so `assembly_level` is `None`, `annotation` is `No`, and all
+  scored genome features are `not reported` and imputed from the echinoderm
+  mean. Coverage is therefore life history only; the genome pipeline in
+  `genomics/` cannot compute values until an assembly is released.
+- Life history: broadcast spawner, planktotrophic echinopluteus (Kino et al.
+  2007), shallow subtidal (low intertidal to ~100 m; Molinet et al. 2013).
+  Generation time `2-5 yr` is estimated from the species' own von Bertalanffy
+  growth parameters (Gebauer & Moreno 1995) rather than a reported age at
+  first maturity; flagged in `notes`.
+- No *L. albus* experiments in the atlas yet.
 ## 2026-11-19 — Weekly sweep 2026-W47 (automated screening)
 
 - Searched Europe PMC, PubMed and OpenAlex for 2026-11-05 to 2026-11-19 with `sweep/queries.yaml`; 38 papers were new to the atlas and screened by `claude-opus-5-5` (effort `low`) against the four inclusion criteria. Decisions: exclude 34, include 3, needs_full_text 1.
