@@ -3,6 +3,15 @@
 Format: newest first. One entry per maintenance pass. See README.md § "Updating the
 atlas" for what a normal entry should record.
 
+## 2026-12-22 — Weekly sweeps 2026-W48 to W52, combined (automated screening)
+
+- Combines the five unmerged weekly sweep PRs (#6–#10), which searched Europe PMC, PubMed and OpenAlex for 2026-11-10 to 2026-12-21 with `sweep/queries.yaml` and screened from title and abstract with `claude-opus-5-5` (effort `low`). Because each week searches 14 days and none of the PRs had been merged, 72 of the 164 screenings repeated a paper an earlier week had already screened; repeats never disagreed. Records here keep the first week's line for each paper, with its original date and reason.
+- 92 distinct papers (95 `seen.tsv` keys; three have no DOI). Decisions: exclude 85, include 4, needs_full_text 2, preprint_hold 1.
+- **No rows were added.** Phase 1 stops before extraction. In `pending_review.tsv`: screened includes Tomanek et al. 2026 (*Mytilus californianus*, aerial heat acclimation then heat shock), He et al. 2026 (*Mytilus coruscus* heat-hardening persistence), Gantt et al. 2026 (*Orbicella* diel thermal variability priming then heat challenge, a null result) and Rufino-Navarro et al. 2027 (*Arbacia lixula* CO2-vent parental provenance); full-text holds for the *Apocyclops royi* four-generation OA x warming paper and the CgHDAC11 *C. gigas* immune priming paper (priming-to-challenge interval not in the abstract); preprint hold for the *Porites astreoides* larval heat x hypoxia carryover paper.
+- Hand correction: the *Acinetobacter baumannii* multi-epitope vaccine paper (10.1016/j.intimp.2026.117689), which the screening model declined to screen and so routed to "needs full text", is moved to `excluded_other.tsv` (not a marine invertebrate).
+- Screened-out papers appended to `excluded_bivalve_temp_ph.tsv` (3), `excluded_coral.tsv` (11), `excluded_immune.tsv` (14), `excluded_other.tsv` (57).
+- Open scope question: natural-site parental provenance contrasts are treated inconsistently. The *Arbacia lixula* vent paper is a screened include (Kozal_2024 precedent), while the W48 *Acropora tersa* thermally-distinct-reef crosses (10.1111/mec.70622) were excluded as selective breeding. A rule in `SCHEMA.md` would settle both.
+
 ## 2026-12-22 — Add *Loxechinus albus* to the Priming likelihood panel
 
 - New `genome_features.tsv` row for the Chilean red sea urchin (Echinoderm).
