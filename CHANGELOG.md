@@ -3,6 +3,15 @@
 Format: newest first. One entry per maintenance pass. See README.md § "Updating the
 atlas" for what a normal entry should record.
 
+## 2026-12-22 — Full-text pass on the W48–W52 abstract-only rows and holds
+
+- Full texts supplied for five papers. Row count unchanged at 143.
+  - `He_2026` → **full text**. Hardening dose filled in: 27 C for 3 h a day for 5 days, against an 18 C control. The ABT gain is significant on recovery days 3 and 5 only (45 C vs 30–35 C). It is absent on day 1 and gone by day 7, so `persistence_days` is now `5`, no longer `~5`. AER and SOD under acute 33 C stay elevated to day 9 and return to control by day 11. Replication filled in (n = 3). The notes flag that ABT is scored in 5 C steps and that each recovery day is a separate tank.
+  - `Gantt_2026` → **full text**. `persistence_days` is now `0`: the 32 C ramp started the day after the 90-day priming ended. Replication filled in: 4 genets per species, 3 tanks per treatment. Direction stays `No effect`, but the notes now say that only DTV-primed fragments paled significantly under heat.
+  - `RufinoNavarro_2027` → **full text**. Site pH filled in: Vent 7.56–7.95 NBS vs Ambient 8.14–8.16. Also filled in: the culture pH, the sample sizes, and the design (a single pooled cross per origin, with 3 flasks per treatment). `persistence_days` is now `0` (Kozal_2024 coding). The full density statistics are added, including the cost at pH 8.2, where Vent-origin cultures lost density faster (42.1% vs 12.7% per 10 d).
+- *Apocyclops royi* (Leung et al. 2026, 10.1002/lno.70564), full-text hold resolved → **excluded** (`excluded_other.tsv`). F0–F3 were held continuously in OA × warming with no release to control conditions, no transplant and no recovery generation. It is removed from `pending_review.tsv`, and `seen.tsv` is set to `exclude`.
+- *Porites astreoides* preprint (Glass et al., 10.64898/2026.12.06.771717) is still held under the preprint rule. Its full text confirms the larval arm meets the criteria, and the hold now notes this so it can be extracted once it is published.
+
 ## 2026-12-22 — Extract the four screened includes from the W48–W52 sweeps
 
 - Four new rows, removed from `pending_review.tsv`; the atlas now has 143 rows.
